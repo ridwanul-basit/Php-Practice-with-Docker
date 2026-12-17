@@ -1,0 +1,10 @@
+
+services:
+  php:
+    image: php:8.4-cli
+    container_name: php-practice
+    working_dir: /app
+    volumes:
+      - ./codes:/app
+    stdin_open: true
+    tty: true
