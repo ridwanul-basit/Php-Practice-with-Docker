@@ -9,7 +9,7 @@ $skills = ["PHP", "JS", "React"]; // Array
 $address = null;       // NULL
 
 var_dump($name);
-var_dump($age);
+echo gettype($age) . "\n";
 var_dump($price);
 var_dump($isDeveloper);
 var_dump($skills);

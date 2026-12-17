@@ -12,6 +12,8 @@ if ($marks >= 80) {
     echo "Below A-";
 }
 
+echo "\n";
+
 $age = 25;
 $hasNID = true;
 
