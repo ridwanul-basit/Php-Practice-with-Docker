@@ -8,6 +8,10 @@ echo "\n";
 $students[1] = "Rahimullah";   // Update value at index 1
 echo $students[1];
 
+$students[] = "Salim";   // Add new value at the end of the array
+echo "\n";
+echo $students[4];
+
 print_r($students);
 
 ?>
