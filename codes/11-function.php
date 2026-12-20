@@ -12,3 +12,5 @@ addNumbers();
 echo "\n";
 
 addNumbers();
+
+?>
