@@ -43,4 +43,15 @@ welcome("Basit");
 echo "\n";
 
 welcome();
+
+function calculate($a, $b) {
+    return $a + $b;
+}
+
+$total = calculate(10, 20);
+
+$finalTotal = $total * 2;
+
+echo $finalTotal;
+echo "\n";
 ?>
