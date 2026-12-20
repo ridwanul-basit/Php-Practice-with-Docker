@@ -33,4 +33,14 @@ function studentInfo($name, $age, $city) {
 
 studentInfo("Basit", 27, "Dhaka");
 
+echo "\n";
+function welcome($name = "Guest") {
+    echo "Welcome " . $name;
+}
+
+welcome("Basit");
+
+echo "\n";
+
+welcome();
 ?>
