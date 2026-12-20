@@ -12,6 +12,8 @@ $students[] = "Salim";   // Add new value at the end of the array
 echo "\n";
 echo $students[4];
 
+unset($students[4]);   // Remove value at index 4
+
 print_r($students);
 
 echo "\n";
