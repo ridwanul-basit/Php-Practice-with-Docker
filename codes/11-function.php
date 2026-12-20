@@ -79,4 +79,16 @@ function myFunction1() {
 
 myFunction1();
 
+// Global Function using $GLOBALS
+
+$name11 = "Basit";
+
+function myFunction2() {
+
+    echo $GLOBALS["name11"];
+
+}
+
+myFunction2();
+
 ?>
