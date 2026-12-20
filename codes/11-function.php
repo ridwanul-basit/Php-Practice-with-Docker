@@ -1,8 +1,10 @@
 <?php
 
+// Normal Function
+
 function addNumbers() {
     $a = 10;
-    $b = 20;
+    $b = 20;                
 
     echo $a + $b;
 }
@@ -12,6 +14,8 @@ addNumbers();
 echo "\n";
 
 addNumbers();
+
+// Value Passing Function
 
 function addNumbers1($a, $b) {
     echo $a + $b;
@@ -22,6 +26,8 @@ addNumbers1(10, 20);
 echo "\n";
 
 addNumbers1(50, 30);
+
+// Student Information Function
 
 function studentInfo($name, $age, $city) {
 
@@ -34,6 +40,9 @@ function studentInfo($name, $age, $city) {
 studentInfo("Basit", 27, "Dhaka");
 
 echo "\n";
+
+// Default Parameter Function
+
 function welcome($name = "Guest") {
     echo "Welcome " . $name;
 }
@@ -43,6 +52,8 @@ welcome("Basit");
 echo "\n";
 
 welcome();
+
+// Return Value Function
 
 function calculate($a, $b) {
     return $a + $b;
