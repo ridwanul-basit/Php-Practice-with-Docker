@@ -13,4 +13,13 @@ echo "\n";
 
 addNumbers();
 
+function addNumbers1($a, $b) {
+    echo $a + $b;
+}
+
+addNumbers(10, 20);
+
+echo "\n";
+
+addNumbers1(50, 30);
 ?>
