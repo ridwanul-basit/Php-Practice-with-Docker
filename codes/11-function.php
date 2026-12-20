@@ -66,4 +66,17 @@ $finalTotal = $total * 2;
 echo $finalTotal;
 echo "\n";
 
+// Global Variable Function
+
+$name = "Basit";
+
+function myFunction1() {
+
+    global $name;
+
+    echo $name;
+}
+
+myFunction1();
+
 ?>
