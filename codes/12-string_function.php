@@ -35,4 +35,13 @@ echo "\n";
 
 echo min(10, 20, 30); // 10
 
+// Date Functions
+
+echo date("Y-m-d");
+echo "\n";
+
+echo date("h:i:s A");
+echo "\n";
+
+echo time();
 ?>
