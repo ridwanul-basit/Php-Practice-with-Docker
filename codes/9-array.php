@@ -14,4 +14,7 @@ echo $students[4];
 
 print_r($students);
 
+echo "\n";
+echo count($students);   // Count the number of elements in the array
+
 ?>
