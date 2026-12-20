@@ -54,4 +54,5 @@ $finalTotal = $total * 2;
 
 echo $finalTotal;
 echo "\n";
+
 ?>
