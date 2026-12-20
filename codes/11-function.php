@@ -91,4 +91,22 @@ function myFunction2() {
 
 myFunction2();
 
+echo "\n";
+
+// Static Variable Function
+
+function counter() {
+
+    static $count = 0;
+
+    $count++;
+
+    echo $count . "\n";
+}
+
+counter();
+counter();
+counter();
+
+echo "\n";
 ?>
