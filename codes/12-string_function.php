@@ -16,3 +16,4 @@ echo "\n";
 
 echo trim("  Hello  ");    // Remove surrounding whitespace
 
+?>
