@@ -17,9 +17,20 @@ function addNumbers1($a, $b) {
     echo $a + $b;
 }
 
-addNumbers(10, 20);
+addNumbers1(10, 20);
 
 echo "\n";
 
 addNumbers1(50, 30);
+
+function studentInfo($name, $age, $city) {
+
+    echo "Name: " . $name . "\n";
+    echo "Age: " . $age . "\n";
+    echo "City: " . $city . "\n";
+
+}
+
+studentInfo("Basit", 27, "Dhaka");
+
 ?>
