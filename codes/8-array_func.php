@@ -436,13 +436,6 @@ if (array_key_exists("age", $student)) {
 // 32. array_pad() - Add values to reach a size
 // ==========================================
 
-echo "\n\n--- 32. array_pad() ---\n";
-
-$numbers = [10, 20, 30];
-
-$result = array_pad($numbers, 5, 0);
-
-print_r($result);
 
 
 // ==========================================
