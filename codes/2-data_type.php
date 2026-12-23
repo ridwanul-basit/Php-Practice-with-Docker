@@ -14,5 +14,5 @@ var_dump($price);
 var_dump($isDeveloper);
 var_dump($skills);
 var_dump($address);
-
+echo gettype($skills) . "\n";
 ?>
